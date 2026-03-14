@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+scalers/
+*.pt
+nasa_power_raw.json
